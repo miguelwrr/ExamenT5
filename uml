@@ -1,0 +1,80 @@
+Clase mando: 
+	atributos: [modelo, precio, estado]
+	equals true si modelo == modelo
+	toString(): toda informacion
+Interfaz dispositivo:
+	metodo cambiarVolumen()
+
+Clase MandoTV:
+	volumen +-5
+
+Clase MandoMinicadena:
+	volumen +-10
+	
+	
+	
+	
+DISEÑO
+
+-------------
+abstract class Mando
+-------------
+#String modelo
+#double precio
+#boolean estado
+-------------
++Mando(modelo, precio)
+-------------
++void powerSwitch()
+
+-------------
+class MandoTV extends Mando
+-------------
+-int volumen
+-int canal
+-------------
++MandoTV(modelo, precio)
+-------------
++subirVolumen()
++bajarVolumen()
+
+-------------
+class MandoMinicadena extends Mando
+-------------
+-int volumen
+-------------
++MandoTV(modelo, precio)
+-------------
++subirVolumen()
++bajarVolumen()
+class MandoTV extends Mando
+-------------
+-int volumen
+-int canal
+-------------
++MandoTV(modelo, precio)
+-------------
++subirVolumen()
++bajarVolumen()
+-------------
+
+class MandoAspiradora extends Mando
+-------------
+-int velocidad
+-------------
++MandoTV(modelo, precio)
+-------------
++subirVelocidad()
++bajarVelocidad()
+-------------
+
+class MandoAC extends Mando
+-------------
+-MODO modo
+-int temperatura
+-int velocidad
+-------------
++MandoTV(modelo, precio)
+-------------
++subirVolumen()
++bajarVolumen()
